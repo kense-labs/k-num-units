@@ -1,4 +1,4 @@
-namespace core;
+namespace num_units_core;
 import std;
 
 // Length: 0=mm(1), 1=cm(10), 2=m(1000), 3=km(1000000)
