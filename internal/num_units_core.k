@@ -12,15 +12,11 @@ fn unit_family(u: i64) -> i64 {
 }
 
 fn unit_factor(u: i64) -> i64 {
-    if u == 0 { return 1; }
-    if u == 1 { return 10; }
-    if u == 2 { return 1000; }
-    if u == 3 { return 1000000; }
-    if u == 10 { return 1; }
-    if u == 11 { return 1000; }
-    if u == 12 { return 1000000; }
-    if u == 20 { return 1; }
-    if u == 21 { return 1000; }
-    if u == 22 { return 60000; }
-    return 0;
+    var f: i64 = 0;
+    if u == 0 || u == 10 || u == 20 { f = 1; }
+    else if u == 1 { f = 10; }
+    else if u == 2 || u == 11 || u == 21 { f = 1000; }
+    else if u == 3 || u == 12 { f = 1000000; }
+    else if u == 22 { f = 60000; }
+    return f;
 }

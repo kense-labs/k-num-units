@@ -14,5 +14,10 @@ fn main() {
     // 03: unknown unit rejected
     let rc_u = num_units::convert_unit(10, 99, 2, c);
     assert(rc_u == 1 && num_units::units_diagnostic(rc_u) == "unknown unit code");
+
+    // 04: cm -> mm and kg -> g conversions & ok diagnostic
+    assert(num_units::convert_unit(5, 1, 0, c) == 0 && c.quotient == 50 && c.remainder_base == 0);
+    assert(num_units::convert_unit(2, 12, 11, c) == 0 && c.quotient == 2000 && c.remainder_base == 0);
+    assert(num_units::units_diagnostic(0) == "ok");
     print("E2E OK");
 }
