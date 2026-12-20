@@ -1,6 +1,6 @@
 # k-num-units
 
-K0177 · 物理量纲换算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0177 · 物理量纲换算 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 物理量纲换算器，覆盖长度(mm/cm/m/km)、质量(mg/g/kg)与时间(ms/s/min)，强制同量纲校验并报告精确商与余数。
 
@@ -11,7 +11,7 @@ K0177 · 物理量纲换算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import num_units;`：
 
 ```sh
-k add kense-labs/k-num-units --version "^0.1.0"
+k add kense-labs/k-num-units --version "^0.1.1"
 k lock
 k audit
 ```
