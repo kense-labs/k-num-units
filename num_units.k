@@ -7,13 +7,13 @@ struct UnitConversion {
     remainder_base: i64 = 0,
 }
 
-fn units_diagnostic(rc: i64) -> const u8[:] {
+inline fn units_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unknown unit code"; }
     return "incompatible physical dimensions";
 }
 
-fn convert_unit(val: i64, src_unit: i64, dst_unit: i64, out: UnitConversion&) -> i64 {
+inline fn convert_unit(val: i64, src_unit: i64, dst_unit: i64, out: UnitConversion&) -> i64 {
     out = UnitConversion { .. };
     let fam_src = num_units_core::unit_family(src_unit);
     let fam_dst = num_units_core::unit_family(dst_unit);
