@@ -27,4 +27,23 @@ fn main() {
             k += 1;
         }
     }
+    // Exercise is_compatible, to_base, add_quantities, compare_quantities, convert_unit_f64
+    let compat = num_units::is_compatible(0, 3) && !num_units::is_compatible(0, 10);
+    law(k, true, compat, compat);
+    k += 1;
+    var bv: i64 = 0;
+    let rc_b = num_units::to_base(2, 22, bv);
+    law(k, true, rc_b == 0, rc_b == 0 && bv == 120000);
+    k += 1;
+    var c2 = num_units::UnitConversion { .. };
+    let rc_a = num_units::add_quantities(1, 3, 500, 2, 2, c2);
+    law(k, true, rc_a == 0, rc_a == 0 && c2.quotient == 1500 && c2.remainder_base == 0);
+    k += 1;
+    var cmp: i64 = 0;
+    let rc_cmp = num_units::compare_quantities(1, 3, 1000, 2, cmp);
+    law(k, true, rc_cmp == 0, rc_cmp == 0 && cmp == 0);
+    k += 1;
+    var fv: f64 = 0.0;
+    let rc_f = num_units::convert_unit_f64(1500.0, 2, 3, fv);
+    law(k, true, rc_f == 0, rc_f == 0 && fv == 1.5);
 }

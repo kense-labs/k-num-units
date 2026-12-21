@@ -3,8 +3,13 @@
 建议导入名为 `num_units`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-convert_unit(input, options) -> Result
-units_diagnostic(error) -> Diagnostic
+convert_unit(val: i64, src_unit: i64, dst_unit: i64, out: UnitConversion&) -> i64
+is_compatible(u1: i64, u2: i64) -> bool
+to_base(val: i64, unit: i64, out: i64&) -> i64
+add_quantities(v1: i64, u1: i64, v2: i64, u2: i64, dst_unit: i64, out: UnitConversion&) -> i64
+compare_quantities(v1: i64, u1: i64, v2: i64, u2: i64, out_cmp: i64&) -> i64
+convert_unit_f64(val: f64, src_unit: i64, dst_unit: i64, out: f64&) -> i64
+units_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |

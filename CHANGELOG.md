@@ -2,6 +2,13 @@
 
 All notable changes to `k-num-units` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-21
+
+### Added
+- Added `is_compatible`, `to_base`, `add_quantities`, `compare_quantities`, and `convert_unit_f64` to `num_units`.
+- Replaced branch chains with constant lookup tables for unit family and factor resolution.
+- Expanded `tests/e2e.k` and `verification/model.k` to cover all new unit operations.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification
