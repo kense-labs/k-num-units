@@ -4,5 +4,12 @@
   "mutant": [
     "if fam_src != fam_dst",
     "if fam_src < 0"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 41,
+    "prefix": 40,
+    "previousFull": 36,
+    "previousSource": "7fb534a3bbcedcd027ec767abef6d9670a15e96b",
+    "preservedRowsSha256": "a4b0784e059839dbb3ee5342cdb570d9467bc75db277db7a972ae40715b78264"
+  }
 }
