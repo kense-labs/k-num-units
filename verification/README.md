@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `7fb534a3bbcedcd027ec767abef6d9670a15e96b`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `c983e47bfed56f8e59561bb162db3ba3db3aadf3`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为物理量纲换算器，覆盖长度(mm/cm/m/km)、质量(mg/g/kg)与时间(ms/s/min)，强制同量纲校验并报告精确商与余数。
-- [独立判据及枚举](model.k) 生成 36 个观察值，期望为真的有 9 个，为假的有 27 个。
+- [独立判据及枚举](model.k) 生成 41 个观察值，期望为真的有 14 个，为假的有 27 个。
 - 输入边界为枚举长度/质量/时间跨单位与未知单位组合，验证跨量纲严格拒绝与基单位守恒关系。
-- 契约文件 SHA-256 为 `4ad3a1caaa1457245ba542245b324fbf4505cac6eaf4eb82a501cc12ac068de3`。
+- 契约文件 SHA-256 为 `f16a815595321608db296a38e7a4c3037ff461eb5d77213b437d0b94a2eb05dd`。
 
 ## 结果
 
 ```text
-states: 71 generated, 36 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=35 Evaluate=35
+states: 81 generated, 41 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=40 Evaluate=40
 VERDICT: PASS
-states: 73 generated, 37 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=36 Evaluate=36
+states: 83 generated, 42 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=41 Evaluate=41
 VERDICT: PASS
 ```
 
